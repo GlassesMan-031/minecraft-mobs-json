@@ -1,0 +1,938 @@
+[
+    {
+        "name": "Creaking",
+        "hostile": true,
+        "health": 1,
+        "damage": {
+            "easy": 3,
+            "normal": 3,
+            "hard": 3
+        },
+        "biomes": [
+            "Pale Garden"
+        ]
+    },
+    {
+        "name": "Creeper",
+        "hostile": true,
+        "health": 20,
+        "damage": {
+            "easy": 4,
+            "normal": 5,
+            "hard": 6
+        },
+        "biomes": [
+            "everywhere"
+        ]
+    },
+    {
+        "name": "Blaze",
+        "hostile": true,
+        "health": 20,
+        "damage": {
+            "easy": 4,
+            "normal": 6,
+            "hard": 9
+        },
+        "biomes": [
+            "Nether"
+        ]
+    },
+    {
+        "name": "Bogged",
+        "hostile": true,
+        "health": 16,
+        "damage": {
+            "easy": 4,
+            "normal": 4,
+            "hard": 4
+        },
+        "biomes": [
+            "Swamp",
+            "Mangrove Swamp",
+            "Trial chambers"
+        ]
+    },
+    {
+        "name": "Breeze",
+        "hostile": true,
+        "health": 30,
+        "damage": {
+            "easy": 1,
+            "normal": 1,
+            "hard": 2
+        },
+        "biomes": [
+            "Trial chambers"
+        ]
+    },
+    {
+        "name": "Elder Guardian",
+        "hostile": true,
+        "health": 80,
+        "damage": {
+            "easy": 5,
+            "normal": 8,
+            "hard": 12
+        },
+        "biomes": [
+            "Ocean Monument"
+        ]
+    },
+    {
+        "name": "Endermite",
+        "hostile": true,
+        "health": 8,
+        "damage": {
+            "easy": 2,
+            "normal": 2,
+            "hard": 3
+        },
+        "biomes": [
+            "everywhere"
+        ]
+    },
+    {
+        "name": "Enderman",
+        "hostile": true,
+        "health": 40,
+        "damage": {
+            "easy": 4,
+            "normal": 6,
+            "hard": 8
+        },
+        "biomes": [
+            "everywhere"
+        ]
+    },
+    {
+        "name": "Ender Dragon",
+        "hostile": true,
+        "health": 200,
+        "damage": {
+            "easy": 3,
+            "normal": 5,
+            "hard": 7
+        },
+        "biomes": [
+            "The End"
+        ]
+    },
+    {
+        "name": "Evoker",
+        "hostile": true,
+        "health": 24,
+        "damage": {
+            "easy": 6,
+            "normal": 6,
+            "hard": 6
+        },
+        "biomes": [
+            "Woodland Mansions",
+            "Raids"
+        ]
+    },
+    {
+        "name": "Ghast",
+        "hostile": true,
+        "health": 10,
+        "damage": {
+            "easy": 9,
+            "normal": 17,
+            "hard": 25
+        },
+        "biomes": [
+            "The Nether"
+        ]
+    },
+    {
+        "name": "Guardian",
+        "hostile": true,
+        "health": 30,
+        "damage": {
+            "easy": 4,
+            "normal": 6,
+            "hard": 9
+        },
+        "biomes": [
+            "Ocean Monument"
+        ]
+    },
+    {
+        "name": "Hoglin",
+        "hostile": true,
+        "health": 40,
+        "damage": {
+            "easy": 5,
+            "normal": 8,
+            "hard": 12
+        },
+        "biomes": [
+            "The Nether"
+        ]
+    },
+    {
+        "name": "Husk",
+        "hostile": true,
+        "health": 20,
+        "damage": {
+            "easy": 2,
+            "normal": 3,
+            "hard": 4
+        },
+        "biomes": [
+            "Desert"
+        ]
+    },
+    {
+        "name": "Magma Cube",
+        "hostile": true,
+        "health": 16,
+        "damage": {
+            "easy": 4,
+            "normal": 6,
+            "hard": 9
+        },
+        "biomes": [
+            "The Nether"
+        ]
+    },
+    {
+        "name": "Phantom",
+        "hostile": true,
+        "health": 20,
+        "damage": {
+            "easy": 4,
+            "normal": 6,
+            "hard": 9
+        },
+        "biomes": [
+            "everywhere"
+        ]
+    },
+    {
+        "name": "Piglin Brute",
+        "hostile": true,
+        "health": 50,
+        "damage": {
+            "easy": 7,
+            "normal": 13,
+            "hard": 19
+        },
+        "biomes": [
+            "The Nether"
+        ]
+    },
+    {
+        "name": "Pillager",
+        "hostile": true,
+        "health": 24,
+        "damage": {
+            "easy": 3,
+            "normal": 4,
+            "hard": 5
+        },
+        "biomes": [
+            "Pillager outpost",
+            "Raids"
+        ]
+    },
+    {
+        "name": "Ravager",
+        "hostile": true,
+        "health": 100,
+        "damage": {
+            "easy": 7,
+            "normal": 12,
+            "hard": 18
+        },
+        "biomes": [
+            "Raids"
+        ]
+    },
+    {
+        "name": "Shulker",
+        "hostile": true,
+        "health": 30,
+        "damage": {
+            "easy": 4,
+            "normal": 4,
+            "hard": 4
+        },
+        "biomes": [
+            "End Cities"
+        ]
+    },
+    {
+        "name": "Silverfish",
+        "hostile": true,
+        "health": 8,
+        "damage": {
+            "easy": 1,
+            "normal": 1,
+            "hard": 1
+        },
+        "biomes": [
+            "Mountains",
+            "Strongholds",
+            "igloos",
+            "Woodland Mansions"
+        ]
+    },
+    {
+        "name":"Skeleton",
+        "hostile": true,
+        "health": 20,
+        "damage": {
+            "easy": 2,
+            "normal": 2,
+            "hard": 3
+        },
+        "biomes": [
+            "everywhere"
+        ]
+    },
+    {
+        "name": "Slime",
+        "hostile": true,
+        "health": 16,
+        "damage": {
+            "easy": 3,
+            "normal": 4,
+            "hard": 6
+        },
+        "biomes": [
+            "Underground",
+            "Swamp"
+        ]
+    },
+    {
+        "name": "Stray",
+        "hostile": true,
+        "health": 20,
+        "damage": {
+            "easy": 3,
+            "normal": 4,
+            "hard": 5
+        },
+        "biomes": [
+            "Frozer River",
+            "Snowy Plains",
+            "Ice Spikes",
+            "Frozen Ocean",
+            "Deep Frozen Ocean",
+            "Legacy Frozen Ocean"
+        ]
+    },
+    {
+        "name": "Vex",
+        "hostile": true,
+        "health": 14,
+        "damage": {
+            "easy": 5,
+            "normal": 9,
+            "hard": 13
+        },
+        "biomes": [
+            "Summoned by Evokers"
+        ]
+    },
+    {
+        "name": "Vindicator",
+        "hostile": true,
+        "health": 24,
+        "damage": {
+            "easy": 7,
+            "normal": 13,
+            "hard": 19
+        },
+        "biomes": [
+            "Woodland Mansions",
+            "Raids"
+        ]
+    },
+    {
+        "name": "Warden",
+        "hostile": true,
+        "health": 500,
+        "damage": {
+            "easy": 16,
+            "normal": 30,
+            "hard": 45
+        },
+        "biomes": [
+            "Deep Dark"
+        ]
+    },
+    {
+        "name": "Witch",
+        "hostile": true,
+        "health": 26,
+        "damage": {
+            "easy": 6,
+            "normal": 6,
+            "hard": 6
+        },
+        "biomes": [
+            "Swamp Huts",
+            "Raids"
+        ]
+    },
+    {
+        "name": "Wither",
+        "hostile": true,
+        "health": 300,
+        "damage": {
+            "easy": 5,
+            "normal": 8,
+            "hard": 12
+        },
+        "biomes": [
+            "Summoned by Player"
+        ]
+    },
+    {
+        "name": "Wither Skeleton",
+        "hostile": true,
+        "health": 20,
+        "damage": {
+            "easy": 5,
+            "normal": 8,
+            "hard": 12
+        },
+        "biomes": [
+            "Nether Fortresses"
+        ]
+    },
+    {
+        "name": "Zoglin",
+        "hostile": true,
+        "health": 40,
+        "damage": {
+            "easy": 5,
+            "normal": 8,
+            "hard": 12
+        },
+        "biomes": [
+            "Created when a Hoglin enters the Overworld"
+        ]
+    },
+    {
+        "name": "Zombie",
+        "hostile": true,
+        "health": 20,
+        "damage": {
+            "easy": 2,
+            "normal": 3,
+            "hard": 4
+        },
+        "biomes": [
+            "everywhere"
+        ]
+    },
+    {
+        "name": "Zombie Villager",
+        "hostile": true,
+        "health": 20,
+        "damage": {
+            "easy": 2,
+            "normal": 3,
+            "hard": 4
+        },
+        "biomes": [
+            "Abadoned Village",
+            "Igloo Basement"
+        ]
+    },
+    {
+        "name": "Allay",
+        "hostile": false,
+        "health": 20,
+        "damage": {
+            "easy": 0,
+            "normal": 0,
+            "hard": 0
+        },
+        "biomes": [
+            "Pillager outpost",
+            "Woodland Mansions"
+        ]
+    },
+        {
+        "name": "Armadillo",
+        "hostile": false,
+        "health": 6,
+        "damage": {
+            "easy": 0,
+            "normal": 0,
+            "hard": 0
+        },
+        "biomes": [
+            "Savanna",
+            "Savanna Plateau",
+            "Windswept Savanna",
+            "Badlands"
+        ]
+    },
+        {
+        "name": "Axolotl",
+        "hostile": false,
+        "health": 14,
+        "damage": {
+            "easy": 2,
+            "normal": 2,
+            "hard": 2
+        },
+        "biomes": [
+            "Lush Caves"
+        ]
+    },
+        {
+        "name": "bat",
+        "hostile": false,
+        "health": 6,
+        "damage": {
+            "easy": 0,
+            "normal": 0,
+            "hard": 0
+        },
+        "biomes": [
+            "Underground"
+        ]
+    },
+        {
+        "name": "Camel",
+        "hostile": false,
+        "health": 32,
+        "damage": {
+            "easy": 0,
+            "normal": 0,
+            "hard": 0
+        },
+        "biomes": [
+            "Dessert",
+            "Dessert Village"
+        ]
+    },
+        {
+        "name": "Cat",
+        "hostile": false,
+        "health": 10,
+        "damage": {
+            "easy": 3,
+            "normal": 3,
+            "hard": 3
+        },
+        "biomes": [
+            "Villages",
+            "Swamp Huts"
+        ]
+    },
+        {
+        "name": "Chicken",
+        "hostile": false,
+        "health": 4,
+        "damage": {
+            "easy": 0,
+            "normal": 0,
+            "hard": 0
+        },
+        "biomes": [
+            "Grass biomes"
+        ]
+    },
+        {
+        "name": "Cod",
+        "hostile": false,
+        "health": 3,
+        "damage": {
+            "easy": 0,
+            "normal": 0,
+            "hard": 0
+        },
+        "biomes": [
+            "Oceans"
+        ]
+    },
+        {
+        "name": "Copper golem",
+        "hostile": false,
+        "health": 12,
+        "damage": {
+            "easy": 0,
+            "normal": 0,
+            "hard": 0
+        },
+        "biomes": [
+            "Built by Player"
+        ]
+    },
+    {
+        "name": "Cow",
+        "hostile": false,
+        "health": 10,
+        "damage": {
+            "easy": 0,
+            "normal": 0,
+            "hard": 0
+        },
+        "biomes": [
+            "plains",
+            "forest",
+            "mountain",
+            "savanna"
+        ]
+    },
+        {
+        "name": "Donkey",
+        "hostile": false,
+        "health": 30,
+        "damage": {
+            "easy": 0,
+            "normal": 0,
+            "hard": 0
+        },
+        "biomes": [
+            "Meadows",
+            "plains",
+            "Savanna"
+        ]
+    },
+        {
+        "name": "Frog",
+        "hostile": false,
+        "health": 10,
+        "damage": {
+            "easy": 0,
+            "normal": 0,
+            "hard": 0
+        },
+        "biomes": [
+            "Swamp"
+        ]
+    },
+        {
+        "name": "Glow Squid",
+        "hostile": false,
+        "health": 10,
+        "damage": {
+            "easy": 0,
+            "normal": 0,
+            "hard": 0
+        },
+        "biomes": [
+            "Ocean Depths",
+            "Ravines",
+            "Underground Lakes"
+        ]
+    },
+        {
+        "name": "Happy Ghast",
+        "hostile": false,
+        "health": 20,
+        "damage": {
+            "easy": 0,
+            "normal": 0,
+            "hard": 0
+        },
+        "biomes": [
+            "Spawned from Dried Ghast"
+        ]
+    },
+        {
+        "name": "Horse",
+        "hostile": false,
+        "health": 30,
+        "damage": {
+            "easy": 0,
+            "normal": 0,
+            "hard": 0
+        },
+        "biomes": [
+            "Meadows",
+            "plains",
+            "Savanna",
+            "Villages"
+        ]
+    },
+        {
+        "name": "Mooshroom",
+        "hostile": false,
+        "health": 10,
+        "damage": {
+            "easy": 0,
+            "normal": 0,
+            "hard": 0
+        },
+        "biomes": [
+            "Mushroom Fields"
+        ]
+    },
+        {
+        "name": "Mule",
+        "hostile": false,
+        "health": 30,
+        "damage": {
+            "easy": 0,
+            "normal": 0,
+            "hard": 0
+        },
+        "biomes": [
+            "Bred from Horse and Donkey"
+        ]
+    },
+    {
+        "name": "Ocelot",
+        "hostile": false,
+        "health": 10,
+        "damage": {
+            "easy": 0,
+            "normal": 0,
+            "hard": 0
+        },
+        "biomes": [
+            "Jungles"
+        ]
+    },
+    {
+        "name": "Parrot",
+        "hostile": false,
+        "health": 6,
+        "damage": {
+            "easy": 0,
+            "normal": 0,
+            "hard": 0
+        },
+        "biomes": [
+            "Jungles"
+        ]
+    },
+    {
+        "name": "Pig",
+        "hostile": false,
+        "health": 10,
+        "damage": {
+            "easy": 0,
+            "normal": 0,
+            "hard": 0
+        },
+        "biomes": [
+            "Grass biomes"
+        ]
+    },
+    {
+        "name": "Pufferfish",
+        "hostile": false,
+        "health": 3,
+        "damage": {
+            "easy": 2,
+            "normal": 2,
+            "hard": 3
+        },
+        "biomes": [
+            "Oceans"
+        ]
+    },
+    {
+        "name": "Rabbit",
+        "hostile": false,
+        "health": 3,
+        "damage": {
+            "easy": 0,
+            "normal": 0,
+            "hard": 0
+        },
+        "biomes": [
+            "Aboveground"
+        ]
+    },
+    {
+        "name": "Salmon",
+        "hostile": false,
+        "health": 3,
+        "damage": {
+            "easy": 0,
+            "normal": 0,
+            "hard": 0
+        },
+        "biomes": [
+            "Oceans",
+            "Rivers"
+        ]
+    },
+    {
+        "name": "Mooshroom",
+        "hostile": false,
+        "health": 10,
+        "damage": {
+            "easy": 0,
+            "normal": 0,
+            "hard": 0
+        },
+        "biomes": [
+            "Mushroom Fields"
+        ]
+    },
+    {
+        "name": "Sheep",
+        "hostile": false,
+        "health": 8,
+        "damage": {
+            "easy": 0,
+            "normal": 0,
+            "hard": 0
+        },
+        "biomes": [
+            "plains",
+            "forest",
+            "mountain",
+            "savanna"
+        ]
+    },
+    {
+        "name": "Skeleton Horse",
+        "hostile": false,
+        "health": 15,
+        "damage": {
+            "easy": 0,
+            "normal": 0,
+            "hard": 0
+        },
+        "biomes": [
+            "Spawns when lightning strikes a Horse"
+        ]
+    },
+    {
+        "name": "Sniffer",
+        "hostile": false,
+        "health": 14,
+        "damage": {
+            "easy": 0,
+            "normal": 0,
+            "hard": 0
+        },
+        "biomes": [
+            "Hatched from Sniffer eggs"
+        ]
+    },
+    {
+        "name": "Snow Golem",
+        "hostile": false,
+        "health": 4,
+        "damage": {
+            "easy": 0,
+            "normal": 0,
+            "hard": 0
+        },
+        "biomes": [
+            "Spawned by Player"
+        ]
+    },
+    {
+        "name": "Squid",
+        "hostile": false,
+        "health": 10,
+        "damage": {
+            "easy": 0,
+            "normal": 0,
+            "hard": 0
+        },
+        "biomes": [
+            "Oceans"
+        ]
+    },
+    {
+        "name": "Strider",
+        "hostile": false,
+        "health": 20,
+        "damage": {
+            "easy": 0,
+            "normal": 0,
+            "hard": 0
+        },
+        "biomes": [
+            "The Nether"
+        ]
+    },
+    {
+        "name": "Tadpole",
+        "hostile": false,
+        "health": 6,
+        "damage": {
+            "easy": 0,
+            "normal": 0,
+            "hard": 0
+        },
+        "biomes": [
+            "Hatched from Frog spawn"
+        ]
+    },
+    {
+        "name": "Tropical Fish",
+        "hostile": false,
+        "health": 3,
+        "damage": {
+            "easy": 0,
+            "normal": 0,
+            "hard": 0
+        },
+        "biomes": [
+            "Oceans",
+            "Mangrove Swamp",
+            "Lush Caves"
+        ]
+    },
+    {
+        "name": "Turtle",
+        "hostile": false,
+        "health": 30,
+        "damage": {
+            "easy": 0,
+            "normal": 0,
+            "hard": 0
+        },
+        "biomes": [
+            "Beaches"
+        ]
+    },
+    {
+        "name": "Villagers",
+        "hostile": false,
+        "health": 20,
+        "damage": {
+            "easy": 0,
+            "normal": 0,
+            "hard": 0
+        },
+        "biomes": [
+            "Villages"
+        ]
+    },
+    {
+        "name": "Wandering Villager",
+        "hostile": false,
+        "health": 20,
+        "damage": {
+            "easy": 0,
+            "normal": 0,
+            "hard": 0
+        },
+        "biomes": [
+            "randomly spawns near the Player"
+        ]
+    },
+    {
+        "name": "Mooshroom",
+        "hostile": false,
+        "health": 10,
+        "damage": {
+            "easy": 0,
+            "normal": 0,
+            "hard": 0
+        },
+        "biomes": [
+            "Mushroom Fields"
+        ]
+    }
+
+]
